@@ -279,7 +279,7 @@ values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_S
  "picklistBinId" : "10122",
  "picklistId" : "1022",
  "binLocationNumber" : "8888888888",
- "primaryOrderId="SHUBHAM2022",
+ "primaryOrderId" : "SHUBHAM2022",
  "primaryShipGroupSeqId" : "00001",
 
  }
