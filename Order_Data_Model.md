@@ -289,3 +289,21 @@ values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_S
  insert into Picklist_Bin(picklist_Bin_Id,picklist_Id,bin_Location_Number,primary_Order_Id,primary_Ship_Group_Seq_Id)
  values('10122','1022',8888888888,'SHUBHAM2022','00001')
  ```
+**PicklistItem**
+```JSON
+[
+{
+ "picklistBinId" : "10122",
+ "orderId" : "SHUBHAM2022",
+ "orderItemSeqId" : "00001",
+ "shipGroupSeqId" : "00001",
+ "inventoryItemId" : "20022",
+ " itemStatusId" : "ITEM_COMPLETED",
+ "quantity" : "15.0"
+ }
+ ]
+```
+```SQL
+ Query- insert into Picklist_Item(picklist_Bin_Id,order_Id,order_Item_Seq_Id,ship_Group_Seq_Id,inventory_Item_Id,item_Status_Id,quantity)
+ values('10122','SHUBHAM2022','00001','00001','20022','ITEM_COMPLETED',15)
+ ```
