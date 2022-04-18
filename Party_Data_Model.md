@@ -26,7 +26,14 @@ For creating a PERSON or ORGANIZATION type Party Data Model these entities are r
 9. PartyContactMechPurpose.
 
 Here I am creating a PERSON-type Party.
+### Important Notes
+```
+1. All entities are named in the Pascal case.
+like: PartyRole.
 
+2. All fields are named in the Camel case.
+like: partyId.
+```
 Let's understand the above entity one by one:-
 ### 1. Party:-
 A Party entity is a master entity. In this entity, we stored all related entities' Id. For creating PERSON type we give "partyTypeId" : "PERSON" and  partyId.
@@ -35,6 +42,43 @@ A Party entity is a master entity. In this entity, we stored all related entitie
 In this entity, we give all about the person's information like the person's firstName,lastName, gender, etc., and also give the partyId for connecting the party entity.
 
 There is a one to one-nofk relationship between the party and the person.
+
+There must be a question coming into our mind what is **one-nofk** relationship?
+### one-nofk:-
+```
+No foreign key indices are maintained for the one-nofk relationship, that is the reason why no foreign key constraints apply to a one-nofk relationship.
+```
+### 3. RoleType:-
+This entity defines the role of the PERSON.
+
+Like: CUSTOMER.
+
+### 4. PartyRole:-
+The PartyRole entity associates the Party and RoleType entities.
+
+There is a Many to Many relationships between Party and RoleType entities. 
+
+### 5. ContactMech:-
+ContactMech entity is the contact mechanism of a person.
+
+Like: Postal address, Telephone, Email, etc.
+
+### 6. PostalAddress:-
+PostalAddress entity has created all types of addresses.
+
+Like: General address, Billing address, Shipping address, Placing Address, etc. Also, give the ContactMechId for connecting the ContactMech entity.
+
+There is a one to one-nofk relationship between ContactMech and PostalAddress.
+
+### 7. TelecomNumber:-
+TelecomNumber entity is used to create a contact number.
+
+There is a one to one-nofk relationship between ContactMech and TelecomNumber.
+
+### 8. PartyContactMech:-
+
+
+
 
 **Party**
 ```JSON
