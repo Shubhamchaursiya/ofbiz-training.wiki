@@ -1,3 +1,41 @@
+### Here we are understanding all about the Party Data model.
+So firstly understand about the party.
+### Party:
+Any person, organization, or group can be a party.
+### Example: 
+In any function, many parties work in it like cooking party, decoration party, DJ party, etc. These are all parties.
+
+The same data model also has a party.
+Here party has two subtypes:-
+1. PERSON.
+2. ORGANIZATION.
+
+Any single person or customer is a PERSON type party and any company or organization are ORGANIZATION type party.
+
+Here we understand all about the PERSON-type party.
+
+For creating a PERSON or ORGANIZATION type Party Data Model these entities are required:-
+1. Party.
+2. Person.
+3. RoleType.
+4. PartyRole.
+5. ContactMech.
+6. PostalAddress.
+7. TelecomNumber.
+8. PartyContactMech.
+9. PartyContactMechPurpose.
+
+Here I am creating a PERSON-type Party.
+
+Let's understand the above entity one by one:-
+### 1. Party:-
+A Party entity is a master entity. In this entity, we stored all related entities' Id. For creating PERSON type we give "partyTypeId" : "PERSON" and  partyId.
+
+### 2. Person:-
+In this entity, we give all about the person's information like the person's firstName,lastName, gender, etc., and also give the partyId for connecting the party entity.
+
+There is a one to one-nofk relationship between the party and the person.
+
 **Party**
 ```JSON
 
