@@ -8,8 +8,9 @@
 }
 ]
 ```
+```SQL
 Query- insert into party (party_Id,party_Type_ID) values(‘shubham2022’,‘PERSON’)
-
+```
 “Person”:
 {
 “partyId” : “shubham2022”,
