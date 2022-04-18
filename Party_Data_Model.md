@@ -88,35 +88,52 @@ Query- insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values('GE
  Query- insert into Postal_Address(contact_Mech_Id,to_Name,address1,city,postal_Code,country_Geo_Id,state_Province_Geo_Id) values('GENERAL2022','Shubham Chaursiya','Village Gorgi Post Mahasonw','Rewa','486553','IND','MP')
 ```
 
-"PartyContactMech" :
+**PartyContactMech**
+```JSON
+[
 {
 "partyId" : "shubham2022",
 "contactMechId" : "GENERAL2022"
 "fromDate" : "2022-04-10 00:00:00.000"
 }
-insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values('shubham2022','GENERAL2022','2022-04-10 00:00:00.000')
+]
+```
+```SQL
+Query- insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values('shubham2022','GENERAL2022','2022-04-10 00:00:00.000')
+```
 
-
-"PartyContactMechPurpose" :
+**PartyContactMechPurpose**
+```JSON
+[
 {
 "partyId" : "shubham2022",
 "contactMechId" : "GENERAL2022",
 "contactMechPurposeTypeId" : "GENERAL_LOCATION",
 "fromDate" : "2022-04-10 00:00:00.000"
 }
-insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
+]
+```
+```SQL
+Query- insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
 values('shubham2022','GENERAL2022','GENERAL_LOCATION','2022-04-10 00:00:00.000')
+```
 
-
-"ContactMech" :
+**ContactMech**
+```JSON
+[
 {
 "contactMechId" : "CURRENT2022",
 "contactMechTypeId" : "POSTAL_ADDRESS"
 }
-insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values('CURRENT2022','POSTAL_ADDRESS')
+]
+```
+```SQL
+Query- insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values('CURRENT2022','POSTAL_ADDRESS')
+```
 
-
-"PostalAddress" :
+**PostalAddress**
+```JSON
+[
 {
  "contactMechId" : "CURRENT2022",
  "toName" : "Shubham Chaursiya",
@@ -126,89 +143,139 @@ insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values('CURRENT20
  "countryGeoId" : "IND" 
  "stateProvinceGeoId" : "MP"
  }
- insert into Postal_Address(contact_Mech_Id,to_Name,address1,city,postal_Code,country_Geo_Id,state_Province_Geo_Id) values('CURRENT2022','Shubham Chaursiya','141 gali number03 Meghdoot nagar','Indore','452001','IND','MP')
+]
+```
+```SQL
 
+Query- insert into Postal_Address(contact_Mech_Id,to_Name,address1,city,postal_Code,country_Geo_Id,state_Province_Geo_Id) values('CURRENT2022','Shubham Chaursiya','141 gali number03 Meghdoot nagar','Indore','452001','IND','MP')
+```
 
-"PartyContactMech" :
+**PartyContactMech**
+```JSON
+[
 {
 "partyId" : "shubham2022",
 "contactMechId" : "CURRENT2022"
 "fromDate" : "2022-04-10 00:00:00.000"
 }
-insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values('shubham2022','CURRENT2022','2022-04-10 00:00:00.000')
+]
+```
+```SQL
+Query- insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values('shubham2022','CURRENT2022','2022-04-10 00:00:00.000')
 
-
-"PartyContactMechPurpose" :
+```
+**PartyContactMechPurpose**
+```JSON
+[
 {
 "partyId" : "shubham2022",
 "contactMechId" : "CURRENT2022",
 "contactMechPurposeTypeId" : "BILLING_LOCATION",
 "fromDate" : "2022-04-10 00:00:00.000"
 }
-insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
+]
+```
+```SQL
+Query- insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
 values('shubham2022','CURRENT2022','BILLING_LOCATION','2022-04-10 00:00:00.000')
-	
+```	
 
-"ContactMech" :
+**ContactMech**
+```JSON
+[
 {
 "contactMechId" : "EMAIL2022",
 "contactMechTypeId" : "EMAIL_ADDRESS",
 "infoString" : "shubham@gmail.com"
 }
-insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID,info_String) values('EMAIL2022','EMAIL_ADDRESS','shubham@gmail.com')
+]
+```
+```SQL
+Query- insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID,info_String) values('EMAIL2022','EMAIL_ADDRESS','shubham@gmail.com')
+```
 
-
-"PartyContactMech" :
+**PartyContactMech**
+```JSON
+[
 {
 "partyId" : "shubham2022",
 "contactMechId" : "EMAIL2022"
 "fromDate" : "2022-04-10 00:00:00.000"
 }
-insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values('shubham2022','EMAIL2022','2022-04-10 00:00:00.000')
+]
+```
+```SQL
 
+Query- insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values('shubham2022','EMAIL2022','2022-04-10 00:00:00.000')
+```
 
-"PartyContactMechPurpose" :
+**PartyContactMechPurpose**
+```JSON
+[
 {
 "partyId" : "shubham2022",
 "contactMechId" : "EMAIL2022",
 "contactMechPurposeTypeId" : "PRIMARY_EMAIL",
 "fromDate" : "2022-04-10 00:00:00.000"
 }
-insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
+]
+```
+```SQL
+Query- insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
 values('shubham2022','EMAIL2022','PRIMARY_EMAIL','2022-04-10 00:00:00.000')
-	
-"ContactMech" :
+```	
+**ContactMech**
+```JSON
+[
 {
 "contactMechId" : "PHONE2022",
 "contactMechTypeId" : "TELECOM_NUMBER"
 }
-insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values('PHONE2022','TELECOM_NUMBER')
+]
+```
+```SQL
+Query- insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values('PHONE2022','TELECOM_NUMBER')
+```
 
-
-"TelecomNumber" :
+**TelecomNumber**
+```JSON
+[
 {
 "contactMechId" : "PHONE2022",
 "areaCode" : "+91",
 "contactNumber" : "9713030224"
 }
-insert into Telecom_Number(contact_Mech_Id,area_Code,contact_Number) values ('PHONE2022','+91','9713030224')
+```
+```SQL
+Query- insert into Telecom_Number(contact_Mech_Id,area_Code,contact_Number) values ('PHONE2022','+91','9713030224')
+```
 
-
-"PartyContactMech" :
+**PartyContactMech**
+```JSON
+[
 {
 "partyId" : "shubham2022",
 "contactMechId" : "PHONE2022"
 "fromDate" : "2022-04-10 00:00:00.000"
 }
-insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values('shubham2022','PHONE2022','2022-04-10 00:00:00.000')
+]
+```
+```SQL
+Query- insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values('shubham2022','PHONE2022','2022-04-10 00:00:00.000')
+```
 
-
-"PartyContactMechPurpose" :
+**PartyContactMechPurpose**
+```JSON
+[
 {
 "partyId" : "shubham2022",
 "contactMechId" : "PHONE2022",
 "contactMechPurposeTypeId" : "PHONE_WORK",
 "fromDate" : "2022-04-10 00:00:00.000"
 }
-insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
+]
+```
+```SQL
+Query-insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
 values('shubham2022','PHONE2022','PHONE_WORK','2022-04-10 00:00:00.000')
+```
