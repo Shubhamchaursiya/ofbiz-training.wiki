@@ -203,7 +203,7 @@ values('22','CCT_VISA','4242424242424242','02/25','Shubham','Chaursiya','CURRENT
 ]
 ```
 ```SQL
- insert into Order_Payment_Preference(order_Payment_Preference_Id,order_Id,payment_Method_Type_Id,payment_Method_Id,present_Flag,swiped_Flag,overflow_Flag,process_Attempt,status_Id,needs_Nsf_Retry,created_Date,created_By_User_Login)
+ Query- insert into Order_Payment_Preference(order_Payment_Preference_Id,order_Id,payment_Method_Type_Id,payment_Method_Id,present_Flag,swiped_Flag,overflow_Flag,process_Attempt,status_Id,needs_Nsf_Retry,created_Date,created_By_User_Login)
 values('2022','SHUBHAM2022','CREDIT_CARD','22','N','N','N',1,'PAYMENT_AUTHORIZED','N','2022-04-16 16:49:27.966','admin')
 ```
 
