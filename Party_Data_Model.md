@@ -54,7 +54,7 @@ This entity defines the role of the PERSON.
 Like: CUSTOMER.
 
 ### 4. PartyRole:-
-The PartyRole entity associates the Party and RoleType entities.
+The PartyRole entity has associated with the Party and RoleType entities.
 
 There is a Many to Many relationships between Party and RoleType entities. 
 
@@ -76,8 +76,14 @@ TelecomNumber entity is used to create a contact number.
 There is a one to one-nofk relationship between ContactMech and TelecomNumber.
 
 ### 8. PartyContactMech:-
+The PartyContactMech entity has associated with the Party and ContactMech entities.
 
+### 9. PartyContactMechPurpose:-
+The PartyContactMechPurpose entity has associated with the Party and ContactMech entities. And give the purpose "contactMechPurposeTypeId" : "GENERAL_LOCATION".
 
+There are many too many relationships between Party and ContactMech.
+
+Here we created the JSON data and insert it into related entities and created Party Data Model.
 
 
 **Party**
