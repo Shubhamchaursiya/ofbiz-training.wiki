@@ -1,12 +1,10 @@
-** Party **
+**Party**
 ```JSON
 
 [
 {
-"partyId" :
-"shubham2022",
-"partyTypeId" :
-"PERSON"
+"partyId" : "shubham2022",
+"partyTypeId" : "PERSON"
 }
 ]
 ```
