@@ -208,4 +208,29 @@ values('22','CCT_VISA','4242424242424242','02/25','Shubham','Chaursiya','CURRENT
  Query- insert into Order_Payment_Preference(order_Payment_Preference_Id,order_Id,payment_Method_Type_Id,payment_Method_Id,present_Flag,swiped_Flag,overflow_Flag,process_Attempt,status_Id,needs_Nsf_Retry,created_Date,created_By_User_Login)
 values('2022','SHUBHAM2022','CREDIT_CARD','22','N','N','N',1,'PAYMENT_AUTHORIZED','N','2022-04-16 16:49:27.966','admin')
 ```
-
+**PaymentGatewayResponse**
+```JSON 
+[
+{
+"paymentGatewayResponseId" : "2222",
+"orderPaymentPreferenceId" : "2022",
+"altReference" : "1250501206422",
+"amount" : "60.0",
+"currencyUomId" : "USD",
+"gatewayCode" : "100",
+"gatewayFlag" : "A",
+"gatewayMessage" : "This is a test processor; no payments were captured or authorized.",
+"paymentMethodId" : "22",
+"paymentMethodTypeId" : "CREDIT_CARD",
+"paymentServiceTypeEnumId" : "PRDS_PAY_AUTH",
+"referenceNum" : "1250501206422",
+"transCodeEnumId" : "PGT_AUTHORIZE",
+"transactionDate" : "2022-04-16 14:56:46.498"
+}
+]
+```
+```SQL
+Query- insert into Payment_Gateway_Response(payment_Gateway_Response_Id,order_Payment_Preference_Id,alt_Reference,amount,currency_Uom_Id,gateway_Code,gateway_Flag,gateway_Message,payment_Method_Id,
+payment_Method_Type_Id,payment_Service_Type_Enum_Id,reference_Num,trans_Code_Enum_Id,transaction_Date)
+values('2222','2022','1250501206422',60,'USD','100','A','This is a test processor; no payments were captured or authorized.','22','CREDIT_CARD','PRDS_PAY_AUTH','1250501206422','PGT_AUTHORIZE','2022-04-16 14:56:46.498')
+```
