@@ -127,6 +127,9 @@ values('SHUBHAM2022','00001','GROUND','UPS','CARRIER','GENERAL2022','N','N')
 Query- insert into Order_Item_Ship_Group_Assoc(order_Id,order_Item_Seq_Id,ship_Group_Seq_Id,quantity)values('SHUBHAM2022','00001','00001',15)
 ```
 
+
+
+
 **OrderItemShipGrpInvRes**
 ```JSON
 [
@@ -307,3 +310,103 @@ values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_S
  Query- insert into Picklist_Item(picklist_Bin_Id,order_Id,order_Item_Seq_Id,ship_Group_Seq_Id,inventory_Item_Id,item_Status_Id,quantity)
  values('10122','SHUBHAM2022','00001','00001','20022','ITEM_COMPLETED',15)
  ```
+**Shipment**
+```JSON
+[
+{
+ "shipmentId" : "2222",
+ "shipmentTypeId" : "SALES_SHIPMENT",
+ "statusId" : "SHIPMENT_INPUT",
+ "primaryOrderId" : "SHUBHAM2022",
+ "primaryShipGroupSeqId" : "00001",
+ "estimatedShipCost" : "12.45",
+ "originFacilityId" : "WebStoreWarehouse",
+ "originContactMechId" : "CURRENT2022",
+ "originTelecomNumberId" : "PHONE2022",
+ "destinationContactMechId" : "CURRENT2022",
+ "destinationTelecomNumberId" : "PHONE2022",
+ "partyIdTo" : "shubham2022",
+ "createdDate" : "2022-04-18 12:59:26.8"
+ }
+ ]
+```
+
+
+**ShipmentItem**
+```JSON
+[
+{ 
+"shipmentId" : "2222",
+"shipmentItemSeqId" : "00022",
+"productId" : "WG-1111",
+"quantity" : "15"
+}
+]
+```
+
+**ShipmentContactMech**
+```JSON
+[
+{
+ "shipmentId" : "2222",
+ "shipmentContactMechTypeId" : "SHIP_TO_ADDRESS",
+ "contectMechId" : "GENERAL2022"
+ }
+ ]
+```
+
+**InvoiceItem**
+```JSON
+[
+{
+ "invoiceId" : "80022",
+ "invoiceItemSeqId" : "00022",
+ "invoiceItemTypeId" : "ITM_SALES_TAX",
+ "overrideGlAccountId" : "224022",
+ "productId" : "WG-1111",
+ "parentInvoiceId" : "80022",
+ "parentInvoiceItemSeqId" : "00001",
+ "quantity" : "15",
+ "amount" : "1.200",
+ "description" : "1% OFB NA Tax"
+ }
+ ]
+```
+
+
+**ShipmentItemBilling**
+```JSON
+[
+{
+ "shipmentId" : "2222",
+ "shipmentItemSeqId" : "00022",
+ "invoiceId" : "80022",
+ "invoiceItemSeqId" : "00022"
+ }
+ ]
+ ```
+
+**ShipmentStatus**
+```JSON
+[
+{ 
+"statusId" : "SHIPMENT_SHIPPED",
+"shipmentId" : "2222",
+"statusDate" : "2022-04-18 16:35:42.707"
+}
+]
+```
+
+**OrderShipment**
+```JSON 
+[
+{
+"orderId" : "SHUBHAM2022",
+"orderItemSeqId" : "00001",
+"shipGroupSeqId" : "00001",
+"shipmentId" : "2222",
+"shipmentItemSeqId" : "00022",
+"quantity" : "15.0"
+}
+]
+```
