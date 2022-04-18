@@ -234,3 +234,23 @@ Query- insert into Payment_Gateway_Response(payment_Gateway_Response_Id,order_Pa
 payment_Method_Type_Id,payment_Service_Type_Enum_Id,reference_Num,trans_Code_Enum_Id,transaction_Date)
 values('2222','2022','1250501206422',60,'USD','100','A','This is a test processor; no payments were captured or authorized.','22','CREDIT_CARD','PRDS_PAY_AUTH','1250501206422','PGT_AUTHORIZE','2022-04-16 14:56:46.498')
 ```
+**InventoryItem**
+```JSON
+[
+{
+ "facilityId" : "WebStoreWarehouse",
+ "locationSeqId" : "TLTLTLUL01",
+ "datetimeReceived" : "2022-04-16 08:00:00.000",
+ "inventoryItemId" : "20022" 
+ "inventoryItemTypeId" : "NON_SERIAL_INV_ITEM",
+ "productId" : "WG-1111",
+ "ownerPartyId" : "Company",
+ "currencyUomId" : "USD",
+ "unitCost" : "20.5"
+ }
+ ]
+ ```
+```SQL
+ Query- insert into Inventory_Item(facility_Id,location_Seq_Id,datetime_Received,inventory_Item_Id,inventory_Item_Type_Id,product_Id,owner_Party_Id,currency_Uom_Id,unit_Cost)
+values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_SERIAL_INV_ITEM','WG-1111','Company','USD',20.5)
+```
