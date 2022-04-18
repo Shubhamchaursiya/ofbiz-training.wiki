@@ -1,0 +1,168 @@
+“Party”:
+{
+“partyId” : “shubham2022”,
+“partyTypeId” : “PERSON”
+}
+Query- insert into party (party_Id,party_Type_ID) values(‘shubham2022’,‘PERSON’)
+
+“Person”:
+{
+“partyId” : “shubham2022”,
+“firstName” : “Shubham”,
+“lastName” : “Chaursiya”,
+“personalTitle” : “Mr.”,
+“nickName” : “Jiggi”,
+“gender” : “Male”,
+“birthDate” : “05-06-2001”,
+“height” : “177”,
+“weight” : “55”,
+“occupation” : “Software Engineer”
+}
+Query- insert into Person (party_Id,first_Name,last_Name,Personal_Title,Nickname,gender,birth_Date,height,weight,Occupation)
+values(‘shubham2022’,‘Shubham’,‘Chaursiya’,‘Mr’,‘Jiggi’,‘M’,‘2001-06-05’,177,55,‘Software Engineer’)
+
+“RoleType”:
+{
+“roleTypeId” : “Customer”,
+}
+Query- insert into Role_Type(role_Type_Id) values (‘Customer’)
+
+“PartyRole” :
+{
+“partyId” : “shubham2022”,
+“roleTypeId” : “Customer”
+}
+Query- insert into Party_Role (party_Id,role_Type_Id)values(‘shubham2022’,‘Customer’)
+
+“ContactMech” :
+{
+“contactMechId” : “GENERAL2022”,
+“contactMechTypeId” : “POSTAL_ADDRESS”
+}
+Query- insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values(‘GENERAL2022’,‘POSTAL_ADDRESS’)
+
+“PostalAddress” :
+{
+“contactMechId” : “GENERAL2022”,
+“toName” : “Shubham Chaursiya”,
+“address1” : “Village Gorgi Post Mahasonw”,
+“city” : “Rewa”,
+“postalCode” : “486553”,
+“countryGeoId” : “IND”
+“stateProvinceGeoId” : “MP”
+}
+Query- insert into Postal_Address(contact_Mech_Id,to_Name,address1,city,postal_Code,country_Geo_Id,state_Province_Geo_Id) values(‘GENERAL2022’,‘Shubham Chaursiya’,‘Village Gorgi Post Mahasonw’,‘Rewa’,‘486553’,‘IND’,‘MP’)
+
+“PartyContactMech” :
+{
+“partyId” : “shubham2022”,
+“contactMechId” : “GENERAL2022”
+“fromDate” : “2022-04-10 00:00:00.000”
+}
+Query- insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values(‘shubham2022’,‘GENERAL2022’,‘2022-04-10 00:00:00.000’)
+
+“PartyContactMechPurpose” :
+{
+“partyId” : “shubham2022”,
+“contactMechId” : “GENERAL2022”,
+“contactMechPurposeTypeId” : “GENERAL_LOCATION”,
+“fromDate” : “2022-04-10 00:00:00.000”
+}
+Query- insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
+values(‘shubham2022’,‘GENERAL2022’,‘GENERAL_LOCATION’,‘2022-04-10 00:00:00.000’)
+
+“ContactMech” :
+{
+“contactMechId” : “CURRENT2022”,
+“contactMechTypeId” : “POSTAL_ADDRESS”
+}
+Query- insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values(‘CURRENT2022’,‘POSTAL_ADDRESS’)
+
+“PostalAddress” :
+{
+“contactMechId” : “CURRENT2022”,
+“toName” : “Shubham Chaursiya”,
+“address1” : “141 gali number03 Meghdoot nagar”,
+“city” : “Indore”,
+“postalCode” : “452011”,
+“countryGeoId” : “IND”
+“stateProvinceGeoId” : “MP”
+}
+Query- insert into Postal_Address(contact_Mech_Id,to_Name,address1,city,postal_Code,country_Geo_Id,state_Province_Geo_Id) values(‘CURRENT2022’,‘Shubham Chaursiya’,‘141 gali number03 Meghdoot nagar’,‘Indore’,‘452001’,‘IND’,‘MP’)
+
+“PartyContactMech” :
+{
+“partyId” : “shubham2022”,
+“contactMechId” : “CURRENT2022”
+“fromDate” : “2022-04-10 00:00:00.000”
+}
+Query- insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values(‘shubham2022’,‘CURRENT2022’,‘2022-04-10 00:00:00.000’)
+
+“PartyContactMechPurpose” :
+{
+“partyId” : “shubham2022”,
+“contactMechId” : “CURRENT2022”,
+“contactMechPurposeTypeId” : “BILLING_LOCATION”,
+“fromDate” : “2022-04-10 00:00:00.000”
+}
+Query- insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
+values(‘shubham2022’,‘CURRENT2022’,‘BILLING_LOCATION’,‘2022-04-10 00:00:00.000’)
+
+“ContactMech” :
+{
+“contactMechId” : “EMAIL2022”,
+“contactMechTypeId” : “EMAIL_ADDRESS”,
+“infoString” : “shubham@gmail.com”
+}
+Query- insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID,info_String) values(‘EMAIL2022’,‘EMAIL_ADDRESS’,‘shubham@gmail.com’)
+
+“PartyContactMech” :
+{
+“partyId” : “shubham2022”,
+“contactMechId” : “EMAIL2022”
+“fromDate” : “2022-04-10 00:00:00.000”
+}
+Query- insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values(‘shubham2022’,‘EMAIL2022’,‘2022-04-10 00:00:00.000’)
+
+“PartyContactMechPurpose” :
+{
+“partyId” : “shubham2022”,
+“contactMechId” : “EMAIL2022”,
+“contactMechPurposeTypeId” : “PRIMARY_EMAIL”,
+“fromDate” : “2022-04-10 00:00:00.000”
+}
+Query- insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
+values(‘shubham2022’,‘EMAIL2022’,‘PRIMARY_EMAIL’,‘2022-04-10 00:00:00.000’)
+
+“ContactMech” :
+{
+“contactMechId” : “PHONE2022”,
+“contactMechTypeId” : “TELECOM_NUMBER”
+}
+Query- insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values(‘PHONE2022’,‘TELECOM_NUMBER’)
+
+“TelecomNumber” :
+{
+“contactMechId” : “PHONE2022”,
+“areaCode” : “+91”,
+“contactNumber” : “9713030224”
+}
+Query- insert into Telecom_Number(contact_Mech_Id,area_Code,contact_Number) values (‘PHONE2022’,‘+91’,‘9713030224’)
+
+“PartyContactMech” :
+{
+“partyId” : “shubham2022”,
+“contactMechId” : “PHONE2022”
+“fromDate” : “2022-04-10 00:00:00.000”
+}
+Query- insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values(‘shubham2022’,‘PHONE2022’,‘2022-04-10 00:00:00.000’)
+
+“PartyContactMechPurpose” :
+{
+“partyId” : “shubham2022”,
+“contactMechId” : “PHONE2022”,
+“contactMechPurposeTypeId” : “PHONE_WORK”,
+“fromDate” : “2022-04-10 00:00:00.000”
+}
+Query- insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
+values(‘shubham2022’,‘PHONE2022’,‘PHONE_WORK’,‘2022-04-10 00:00:00.000’)
