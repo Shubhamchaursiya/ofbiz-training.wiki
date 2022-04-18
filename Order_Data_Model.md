@@ -330,7 +330,11 @@ values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_S
  }
  ]
 ```
-
+```SQL
+Query- insert into Shipment(shipment_Id,shipment_Type_Id,status_Id,primary_Order_Id,primary_Ship_Group_Seq_Id,estimated_Ship_Cost,origin_Facility_Id,origin_Contact_Mech_Id,origin_Telecom_Number_Id,
+destination_Contact_Mech_Id,destination_Telecom_Number_Id,party_Id_To,created_Date)
+values('2222','SALES_SHIPMENT','SHIPMENT_INPUT','SHUBHAM2022','00001',12.45,'WebStoreWarehouse','CURRENT2022','PHONE2022','CURRENT2022','PHONE2022','SHUBHAM1004','2022-04-18 12:59:26.8')
+```
 
 **ShipmentItem**
 ```JSON
@@ -343,7 +347,9 @@ values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_S
 }
 ]
 ```
-
+```SQL
+Query- insert into Shipment_Item(shipment_Id,shipment_Item_Seq_Id,product_Id,quantity)values('2222','00022','WG-1111',15)
+```
 **ShipmentContactMech**
 ```JSON
 [
@@ -353,6 +359,9 @@ values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_S
  "contectMechId" : "GENERAL2022"
  }
  ]
+```
+```SQL
+Query- insert into Shipment_Contact_Mech(shipment_Id,shipment_Contact_Mech_Type_Id,contact_Mech_Id)values('2222','SHIP_TO_ADDRESS','GENERAL2022')
 ```
 
 **InvoiceItem**
@@ -372,7 +381,10 @@ values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_S
  }
  ]
 ```
-
+```SQL
+Query- insert into Invoice_Item(invoice_Id,invoice_Item_Seq_Id,invoice_Item_Type_Id,override_Gl_Account_Id,product_Id,parent_Invoice_Id,parent_Invoice_Item_Seq_Id,quantity,amount,description)
+values('8001','00022','ITM_SALES_TAX','224000','WG-1111','8009','00001',15,1.20,'1% OFB NA Tax')
+```
 
 **ShipmentItemBilling**
 ```JSON
@@ -385,7 +397,10 @@ values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_S
  }
  ]
  ```
-
+```SQL
+Query- insert into Shipment_Item_Billing(shipment_Id,shipment_Item_Seq_Id,invoice_Id,invoice_Item_Seq_Id)
+ values('2222','00022','8001','00022')
+```
 **ShipmentStatus**
 ```JSON
 [
@@ -395,6 +410,9 @@ values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_S
 "statusDate" : "2022-04-18 16:35:42.707"
 }
 ]
+```
+```SQL
+Query- insert into Shipment_Status(status_Id,shipment_Id,status_Date)values('SHIPMENT_SHIPPED','2222','2022-04-18 16:35:42.707')
 ```
 
 **OrderShipment**
@@ -409,4 +427,9 @@ values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_S
 "quantity" : "15.0"
 }
 ]
+```
+```SQL
+Query- insert into Order_Shipment(order_Id,order_Item_Seq_Id,ship_Group_Seq_Id,shipment_Id,shipment_Item_Seq_Id,quantity)
+values('SHUBHAM2022','00001','00001','2222','00022',15)
+
 ```
