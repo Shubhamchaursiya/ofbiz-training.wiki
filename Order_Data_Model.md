@@ -254,3 +254,20 @@ values('2222','2022','1250501206422',60,'USD','100','A','This is a test processo
  Query- insert into Inventory_Item(facility_Id,location_Seq_Id,datetime_Received,inventory_Item_Id,inventory_Item_Type_Id,product_Id,owner_Party_Id,currency_Uom_Id,unit_Cost)
 values('WebStoreWarehouse','TLTLTLUL01','2022-04-16 08:00:00.000','20022','NON_SERIAL_INV_ITEM','WG-1111','Company','USD',20.5)
 ```
+
+**Picklist**
+```JSON
+[
+{
+ "picklistId" : "1022",
+ "description" : "For picker",
+ "shipmentMethodTypeId" : "GROUND",
+ "statusId" : "PICKLIST_ASSIGNED",
+ "picklistDate" : "2022-04-17 16:35:42.707",
+ "createdByUserLogin" : "admin"
+ }
+ ]
+ ```
+```SQL
+ Query- insert into Picklist(picklist_Id,description,shipment_Method_Type_Id,status_Id,picklist_Date,created_By_User_Login)values('1022','For picker','GROUND','PICKLIST_ASSIGNED','2022-04-17 16:35:42.707','admin')
+```
