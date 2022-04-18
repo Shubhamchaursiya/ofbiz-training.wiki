@@ -116,7 +116,7 @@ values('SHUBHAM2022','00001','GROUND','UPS','CARRIER','GENERAL2022','N','N')
 {
 "orderId" : "SHUBHAM2022", 
 "orderItemSeqId" : "00001", 
-"shipGroupSeqId="00001",
+"shipGroupSeqId" : "00001",
 "quantity" : "15.0"
 }
 ]
@@ -126,6 +126,7 @@ Query- insert into Order_Item_Ship_Group_Assoc(order_Id,order_Item_Seq_Id,ship_G
 ```
 
 **OrderItemShipGrpInvRes**
+```JSON
 [
 {
  "orderId" : "SHUBHAM2022",
