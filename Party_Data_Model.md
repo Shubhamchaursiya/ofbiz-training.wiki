@@ -1,8 +1,15 @@
-“Party”:
+** Party **
+```JSON
+
+[
 {
-“partyId” : “shubham2022”,
-“partyTypeId” : “PERSON”
+"partyId" :
+"shubham2022",
+"partyTypeId" :
+"PERSON"
 }
+]
+```
 Query- insert into party (party_Id,party_Type_ID) values(‘shubham2022’,‘PERSON’)
 
 “Person”:
