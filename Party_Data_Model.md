@@ -33,30 +33,46 @@ Query- insert into Person (party_Id,first_Name,last_Name,Personal_Title,Nickname
 values('shubham2022','Shubham','Chaursiya','Mr','Jiggi','M','2001-06-05',177,55,'Software Engineer')
 ```
 
-"RoleType":
+**RoleType**
+```JSON
+[
 {
 "roleTypeId" : "Customer",
 }
-insert into Role_Type(role_Type_Id) values ('Customer')
-
-
-"PartyRole" :
+]
+```
+```SQL
+Query- insert into Role_Type(role_Type_Id) values ('Customer')
+```
+**PartyRole**
+```JSON
+[
 {
 "partyId" : "shubham2022",
 "roleTypeId" : "Customer"
 }
-insert into Party_Role (party_Id,role_Type_Id)values('shubham2022','Customer')
+]
+```
+```SQL
+Query- insert into Party_Role (party_Id,role_Type_Id)values('shubham2022','Customer')
+```
 
-
-"ContactMech" :
+**ContactMech**
+```JSON
+[
 {
 "contactMechId" : "GENERAL2022",
 "contactMechTypeId" : "POSTAL_ADDRESS"
 }
-insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values('GENERAL2022','POSTAL_ADDRESS')
+]
+```
+```SQL
+Query- insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values('GENERAL2022','POSTAL_ADDRESS')
+```
 
-
-"PostalAddress" :
+**PostalAddress**
+```JSON
+[
 {
  "contactMechId" : "GENERAL2022",
  "toName" : "Shubham Chaursiya",
@@ -66,8 +82,11 @@ insert into Contact_Mech(contact_Mech_Id,contact_Mech_Type_ID) values('GENERAL20
  "countryGeoId" : "IND" 
  "stateProvinceGeoId" : "MP"
  }
- insert into Postal_Address(contact_Mech_Id,to_Name,address1,city,postal_Code,country_Geo_Id,state_Province_Geo_Id) values('GENERAL2022','Shubham Chaursiya','Village Gorgi Post Mahasonw','Rewa','486553','IND','MP')
-
+]
+```
+```SQL
+ Query- insert into Postal_Address(contact_Mech_Id,to_Name,address1,city,postal_Code,country_Geo_Id,state_Province_Geo_Id) values('GENERAL2022','Shubham Chaursiya','Village Gorgi Post Mahasonw','Rewa','486553','IND','MP')
+```
 
 "PartyContactMech" :
 {
