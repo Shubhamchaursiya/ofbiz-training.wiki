@@ -1,5 +1,70 @@
 ## [Party_Data_Model](https://github.com/Shubhamchaursiya/ofbiz-training/wiki/Party_Data_Model)
 
+### Here we are understanding all about the Order Data model.
+The ORDER entity is subtyped into SALES ORDER and
+PURCHASE ORDER to cover both sales and purchase orders. Orders are com-
+posed of ORDER ITEMs that specify the product(s) that are to be ordered,
+hence the relationship to PRODUCT. The ORDER ITEM is also subtyped into
+PURCHASE ORDER ITEM and SALES ORDER ITEM to accommodate information about the ORDER ITEM that is just for a purchase order item or for a
+sales order item. Each ORDER ITEM may be for one and only one PRODUCT
+or maybe for one and only one PRODUCT FEATURE. PRODUCT FEATURES
+may be ordered via an ORDER ITEM such as a certain COLOR, SIZE, SOFT-
+WARE FEATURE, or other product variation that may be included in the order.
+These features can be specified via the recursive relationship ordered 
+from an ORDER ITEM that is for a product feature that is ordered for an
+ORDER ITEM that is for a product feature.
+
+### Important Notes
+```
+1. All entities are named in the Pascal case.
+like: PartyRole.
+
+2. All fields are named in the Camel case.
+like: partyId.
+```
+For creating Order Data Model these entities are required:-
+### 1. OrderHeader
+### 2. OrderItem
+### 3. OrderRole
+### 4. ContactMech
+### 5. OrderContactMech
+### 6. OrderContactMechPurpose
+### 7. OrderItemShipGroup
+### 8. OrderItemShipGroupAssoc
+### 9. OrderItemShipGrpInvRes
+### 10. PaymentMethod
+### 11. CreditCard
+### 12. OrderPaymentPreference
+### 13. PaymentGatewayResponse
+### 14. InventoryItem
+### 15. Picklist
+### 16. PicklistBin
+### 17. PicklistItem
+### 18. Shipment
+### 19. ShipmentItem
+### 20. ShipmentContactMech
+### 21. InvoiceItem
+### 22. ShipmentItemBilling
+### 23. ShipmentStatus
+### 24. OrderShipment
+
+### one-nofk:-
+```
+No foreign key indices are maintained for the one-nofk relationship, that is the reason why no foreign key constraints apply to a one-nofk relationship.
+```
+### 1. OrderHeader:-
+An OrderHeader entity is a master entity. In this entity, we stored all related entities' Id. For creating PURCHASE_ORDER or SALES_ORDER type we give" orderTypeId" : "PURCHASE_ORDER" and orderId.
+
+### 2. OrderItem:-
+The Order Item entity contains the basic information of the item such as Product Id, Weight of the item, Quantity, etc. Also provides OrderId to connect OrderHeader and OrderItem.
+
+There is a one to Many relationships between OrderHeader and OrderItem entities. 
+
+### 3. OrderRole:-
+The OrderRole entity is used to define its RoleType.
+
+There are many too many relationships between Party and OrderHeader.
+
 **OrderHeader**
 ```JSON
 [
