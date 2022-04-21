@@ -65,6 +65,43 @@ The OrderRole entity is used to define its RoleType.
 
 There are many too many relationships between Party and OrderHeader.
 
+### Many to Many Relationship
+```
+Many-to-many relation is a context-based relationship, it is valid for a certain time. It associates entities like OrderContactMech associates Order and ContactMech.
+```
+
+### 4. ContactMech:-
+ContactMech entity is the contact mechanism of a person.
+
+Like: Postal address, Telephone, Email, etc.
+
+### 5. PostalAddress:-
+PostalAddress entity has created all types of addresses.
+
+Like: General address, Billing address, Shipping address, Placing Address, etc. Also, give the ContactMechId for connecting the ContactMech entity.
+
+There is a one to one-nofk relationship between ContactMech and PostalAddress.
+
+### 6. TelecomNumber:-
+TelecomNumber entity is used to create a contact number.
+
+There is a one to one-nofk relationship between ContactMech and TelecomNumber.
+
+### 7. OrderContactMech:-
+The OrderContactMech entity has associated with the Order and ContactMech entities.
+
+### 8. OrderItemShipGroup:
+The OrderItemShipGroup entity does the grouping of the items of the order like we ordered 4 items in one order, 2 are Samsung phones and 2 iPhones, if both have different sellers then group the items of both the sellers together and will make it one order. 
+
+### 9. PaymentMethod:-
+PaymentMethod Entity is used to define the payment method of the order that we will do the payment COD, UPI, or credit card.
+
+### 10. CreditCard:-
+The Credit Card entity is created to pay for the order with the Credit Card.
+
+### 11. InventoryItem:-
+The InventoryItem entity is used to manage the items in the inventory, which inventory contains how many items.
+
 **OrderHeader**
 ```JSON
 [
