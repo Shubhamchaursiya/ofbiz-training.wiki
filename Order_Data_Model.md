@@ -102,6 +102,18 @@ The Credit Card entity is created to pay for the order with the Credit Card.
 ### 11. InventoryItem:-
 The InventoryItem entity is used to manage the items in the inventory, which inventory contains how many items.
 
+### 12. CommunicationEvent:-
+The CommunicationEvent entity is used to record communication between two parties.
+
+### 13. OrderBlockList:-
+ This entity is used to record every fraud of the customer.
+### Important Note:-
+```
+1. The entity which has the attribute in the last name that is supported tables.
+2. It supports other tables without affecting any other tables.
+3. Where the future new field is needed, then by not adding a new field in the existing table and putting it in the attribute entity.
+4. The attribute entity describes the many-to-many relationship between the attribute entity and other connecting entities.
+
 **OrderHeader**
 ```JSON
 [
